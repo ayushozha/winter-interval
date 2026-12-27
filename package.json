@@ -1,0 +1,17 @@
+{
+  "name": "winter-interval",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Can two spaces change what you recall? A pocket experiment compares nine digits in one line with three groups of three.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/interval/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/interval/engine.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py interval"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
